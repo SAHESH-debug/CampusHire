@@ -1,0 +1,4 @@
+Software Engineering Intern
+Required: Python, REST APIs, SQL and Git.
+Preferred: Flask, Docker and AWS.
+Help our engineering team design services for university libraries and build automated tests.

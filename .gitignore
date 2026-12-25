@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+node_modules/
+instance/
+*.sqlite*
+*.log
+
+.env.*
+*.db
+*.key
+*.pem
+wheels/
+.ruff_cache/

@@ -1,0 +1,17 @@
+Jaya Krishnan
+jaya@example.test
+Education
+B.Tech in Computer Science, Lakeside Institute of Technology, 2027
+CGPA: 8.65/10
+Active Backlogs: 0
+Technical Skills
+Python, Flask, Git, SQL, PostgreSQL, HTML, CSS, JavaScript
+Projects
+Built REST APIs in Python and Flask to manage equipment loans for 300 students.
+Used PostgreSQL transactions to prevent duplicate reservations.
+Implemented automated tests using Pytest and GitHub Actions.
+Experience
+Software intern at Example Labs, May to July 2026.
+Designed a dashboard for monitoring equipment repairs.
+Certifications
+Foundations of Cloud Computing, 2026
